@@ -1,7 +1,7 @@
 # FlagPilot — an AI rollout agent for Flagsmith
 
 **Toggle Wars 2026 · Track 02: AI Agents & Feature Flags ($1,000)**
-Built solo by Umar Shareef. Live demo: _URL added after deploy — see below._
+Built solo by Umar Shareef. Live demo: https://flagpilot-qgbei58bd-umarshareef0165-7088s-projects.vercel.app (verified public; runs in labelled DEMO mode until a Flagsmith token is connected — see below).
 
 ## The problem
 
