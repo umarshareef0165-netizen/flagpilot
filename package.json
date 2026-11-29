@@ -1,0 +1,29 @@
+{
+  "name": "flagpilot",
+  "version": "1.0.0",
+  "description": "FlagPilot — an AI rollout agent that turns plain-English feature requests into safe, approval-gated Flagsmith rollouts. Toggle Wars 2026, Track 02.",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "cli": "tsx cli/flagpilot.ts",
+    "dev": "next dev",
+    "start": "next start",
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "next": "^14.2.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "tsx": "4.19",
+    "typescript": "5.6",
+    "vitest": "2.1"
+  }
+}
